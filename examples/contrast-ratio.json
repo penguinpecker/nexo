@@ -1,0 +1,6 @@
+{
+  "name":"Contrast Ratio",
+  "slug":"contrast-ratio",
+  "sample":"#212833  #F8D76A",
+  "source":"export default input => { const colors = input.match(/#[a-f0-9]{6}\\b/gi)||[]; if(colors.length<2) return 'Enter two six-digit hex colors.'; const light = h => h.slice(1).match(/../g).reduce((sum,n,i)=>{ const v=parseInt(n,16)/255; return sum+[.2126,.7152,.0722][i]*(v<=.04045?v/12.92:((v+.055)/1.055)**2.4) },0); const [a,b]=colors.slice(0,2).map(light).sort((x,y)=>y-x); return ((a+.05)/(b+.05)).toFixed(2)+' : 1' }"
+}

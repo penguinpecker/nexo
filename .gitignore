@@ -1,0 +1,24 @@
+.DS_Store
+node_modules/
+.nexo/
+.wrangler/
+*.log
+__pycache__/
+.env*
+.dev.vars*
+*.key
+*.pem
+*.p12
+*.pfx
+*.sqlite*
+/video/
+/qa/out/
+/cloud/qa/
+/cloud/market.json
+/cloud/publish.json
+/public/app.js
+/public/nexo-base.zip
+/public/nexo.mjs
+
+# Local marketplace seeding script
+/qa/publish.mjs

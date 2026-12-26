@@ -1,0 +1,6 @@
+{
+  "name": "Clean Notes",
+  "slug": "clean-notes",
+  "sample": "[09:12] Maya will send the design on Friday.",
+  "source": "export default text => text.replace(/\\[\\d{2}:\\d{2}\\]\\s*/g, '').trim()"
+}

@@ -1,0 +1,6 @@
+{
+  "name":"Change Notes",
+  "slug":"change-notes",
+  "sample":"Deploy JavaScript agents from the CLI. Added MCP publishing and rollback.",
+  "instructions":"Write a single concise release note for the user. Start with a verb. Return only one sentence, no heading, no formatting. Use only the supplied facts."
+}

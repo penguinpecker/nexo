@@ -1,0 +1,6 @@
+{
+  "name": "Action Items",
+  "slug": "action-items",
+  "sample": "Leo will test the build on Monday.",
+  "instructions": "Turn commitments into a plain task list. Write one short line per task in the format Owner — task — deadline. Preserve names and stated deadlines. Omit missing fields. No headings, preamble or other text."
+}

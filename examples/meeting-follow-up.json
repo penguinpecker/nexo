@@ -1,0 +1,9 @@
+{
+  "name": "Meeting Follow Up",
+  "slug": "meeting-follow-up",
+  "sample": "[09:12] Maya will send the design on Friday.\n[09:14] Leo will test the build on Monday.",
+  "steps": [
+    {"slug": "clean-notes", "version": 1},
+    {"slug": "action-items", "version": 1}
+  ]
+}

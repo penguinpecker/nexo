@@ -1,0 +1,6 @@
+{
+  "name": "Color Finder",
+  "slug": "color-finder",
+  "sample": "body { color: #212833; background: #f8d76a; }",
+  "source": "export default input => { const colors = [...new Set((input.match(/#[a-f0-9]{6}\\b/gi)||[]).map(x=>x.toUpperCase()))]; return colors.length ? colors.join('  ') : 'Paste CSS containing six-digit hex colors.' }"
+}

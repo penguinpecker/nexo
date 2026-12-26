@@ -1,0 +1,8 @@
+Nexo
+Copyright 2026 Nexo contributors
+
+Nexo includes the Agentic Web browser runtime distributed by Cognizant AI Labs,
+which incorporates the nsdeploy browser runtime. Its license and change history
+are preserved in public/runtime/LICENSE.txt and public/runtime/README.md.
+
+Font and software acknowledgments are listed in THIRD_PARTY_NOTICES.md.

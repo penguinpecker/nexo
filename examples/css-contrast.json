@@ -1,0 +1,6 @@
+{
+ "name":"CSS Contrast",
+ "slug":"css-contrast",
+ "sample":"a { color: #FFFFFF; background: #111827; }",
+ "steps":[{"slug":"color-finder","version":1},{"slug":"contrast-ratio","version":1}]
+}

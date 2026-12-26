@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS agents (
+ slug TEXT PRIMARY KEY, owner TEXT NOT NULL, active INTEGER NOT NULL, latest INTEGER NOT NULL, changed INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS agent_owner ON agents(owner);
+CREATE INDEX IF NOT EXISTS agent_order ON agents(changed DESC);
+CREATE TABLE IF NOT EXISTS agent_versions (
+ slug TEXT NOT NULL REFERENCES agents(slug) ON DELETE CASCADE,
+ version INTEGER NOT NULL, config TEXT NOT NULL, preview TEXT NOT NULL, created INTEGER NOT NULL,
+ PRIMARY KEY(slug,version)
+);
+CREATE TABLE IF NOT EXISTS agent_access (owner TEXT PRIMARY KEY, digest TEXT UNIQUE NOT NULL);
